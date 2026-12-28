@@ -87,6 +87,7 @@ A curated list of awesome tools, integrations, extensions, plugins, frameworks, 
 - [**claude-code-prompt-improver**](https://github.com/severity1/claude-code-prompt-improver): Intelligent prompt improver hook for Claude Code. Type vibes, ship precision.
 
 ---
+- [**agent-onboard**](https://github.com/dingjiai/agent-onboard): One-command installer and configurator for Claude Code (also Codex and Antigravity CLI) on Windows, macOS, and Linux — no WSL, admin rights, or preinstalled Node.js; bring your own API key. MIT, no telemetry.
 
 ## Usage Tracker
 
